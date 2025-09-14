@@ -47,9 +47,10 @@ I am also a member of the Interfaculty center for research and technology transf
 ---
 
 ## 🛠️ Skills & Tools
-- **Physics & Modeling:** Soft Matter, Complex Systems, Nanoscience  
-- **Experimental:** Microscopy, Optical Methods, Microfabrication  
-- **Programming:** Python (NumPy, SciPy, Matplotlib), MATLAB  
+- **Physics & Modeling:** Photonics, Soft Matter, Complex Systems, Nanoscience  
+- **Experimental:** Optics, Microscopy, Spectroscopy, Photolithography  
+- **Programming:** Python (NumPy, SciPy, Matplotlib, Pandas), C/C++
+- **Machine learning:** Computer vision, Reinforcement learning  
 - **Other:** Data Analysis, Scientific Visualization  
 
 ---
@@ -60,5 +61,5 @@ I am also a member of the Interfaculty center for research and technology transf
 
 ---
 
-✨ *Always open to collaborations and discussions 
+✨ Always open to collaborations and discussions 
 
