@@ -5,7 +5,7 @@
 
 ## 🔬 About Me
 
-👋 Hi there, I'm Desmond.
+**👋 Hi there, I'm Desmond.**
 
 I am a **physicist** currently finalising my PhD at the [Molecular Nanophotonics lab, Leipzig University](https://home.uni-leipzig.de/~physik/sites/mona/). My research focuses on the **assembly and self-organisation of structures at the micro/nano scale**, working at the intersection of **photonics and nanoscience**.  
 
@@ -42,7 +42,7 @@ I am also a member of the Interfaculty center for research and technology transf
 - 📧 Email: [desmondquinn17@gmail.com](mailto:desmondquinn17@gmail.com)  
 - 💼 LinkedIn: [https://linkedin.com/in/desmondquinn](https://de.linkedin.com/in/desmond-joseph-quinn-30820916a)  
 
----
 
-✨ Always open to collaborations and discussions 
+
+**✨ Always open to collaborations and discussions**
 
