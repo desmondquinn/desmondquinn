@@ -12,13 +12,6 @@ I am a **physicist** currently finalising my PhD at the [Molecular Nanophotonics
 I am also a member of the Interfaculty center for research and technology transfer [b-ACT matter](https://research.uni-leipzig.de/bact/), where I collaborate on interdisciplinary projects bridging physics and the life sciences.  
 
 
-
-## 🌟 Research & Career Focus  
-- Physics & Photonics
-- Data Science & ML
-- Biotech & MedTech  
-
-
 ## 📚 Publications
 - [Thermofluidic Nonequilibrium Assembly of Reconfigurable Functional Structures](https://pubs.acs.org/doi/10.1021/acsnano.5c05766) — ACS nano, 2025  
 - [Regulated polarization of active particles in local osmotic flow fields](https://www.nature.com/articles/s42005-025-02132-y) — Communications Physics (Nature Portfolio), 2025  
