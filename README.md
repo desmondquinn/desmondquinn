@@ -33,7 +33,7 @@ I am also a member of the Interfaculty center for research and technology transf
 ## 🛠️ Skills & Tools
 - **Programming**: Python (NumPy, SciPy, Pandas, Matplotlib), C/C++, MATLAB, Flask, MongoDB  
 - **Machine Learning & Modeling**: Computer vision, inverse modeling, reinforcement learning, statistical analysis, numerical simulation, applied mathematics for modeling complex systems  
-- **Experimental & Hardware**: Photonics, integrated photonics, imaging, microscopy, spectroscopy, photolithography, microfluidics, lab automation
+- **Experimental & Hardware**: Photonics, imaging, microscopy, spectroscopy, photolithography, microfluidics, lab automation
 - **Analysis & Visualization**: Data analysis, scientific computing, visualizing experimental datasets, workflow optimization
 
 
